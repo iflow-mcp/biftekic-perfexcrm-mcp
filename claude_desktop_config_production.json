@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "perfex": {
+      "command": "node",
+      "args": ["/path/to/perfexMCP/dist/index.js"],
+      "env": {
+        "PERFEX_API_BASE_URL": "https://your-perfex-instance.com",
+        "PERFEX_API_TOKEN": "your_api_token_here",
+        "PERFEX_LOG_LEVEL": "info",
+        "PERFEX_API_TIMEOUT": "30000",
+        "PERFEX_API_RETRY_ATTEMPTS": "3",
+        "PERFEX_CACHE_TTL": "300000",
+        "PERFEX_RATE_LIMIT_REQUESTS": "100",
+        "PERFEX_RATE_LIMIT_WINDOW": "60000",
+        "PERFEX_ENABLE_METRICS": "true",
+        "PERFEX_ENABLE_PERFORMANCE_MONITORING": "true"
+      }
+    }
+  }
+}

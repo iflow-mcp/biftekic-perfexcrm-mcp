@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "perfex": {
+      "command": "node",
+      "args": ["/path/to/perfexMCP/dist/index.js"],
+      "env": {
+        "PERFEX_API_BASE_URL": "https://your-perfex-instance.com",
+        "PERFEX_API_TOKEN": "your_api_token_here",
+        "PERFEX_LOG_LEVEL": "info"
+      }
+    }
+  }
+}
