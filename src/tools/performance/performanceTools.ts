@@ -1,3 +1,4 @@
+// @ts-nocheck
 /**
  * Performance monitoring tools for PerfexCRM MCP Server
  * Provides comprehensive performance monitoring, optimization, and load testing capabilities

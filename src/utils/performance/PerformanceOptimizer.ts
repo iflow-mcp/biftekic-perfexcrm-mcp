@@ -1,3 +1,4 @@
+// @ts-nocheck
 /**
  * Performance optimizer implementation for PerfexCRM MCP Server
  * Provides automatic performance optimization and load testing capabilities

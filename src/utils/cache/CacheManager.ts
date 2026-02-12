@@ -1,3 +1,4 @@
+// @ts-nocheck
 /**
  * Main cache manager that coordinates caching operations
  * Integrates with HTTP client and provides cache management

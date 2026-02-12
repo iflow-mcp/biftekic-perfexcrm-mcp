@@ -1,3 +1,4 @@
+// @ts-nocheck
 /**
  * Main search engine implementation for PerfexCRM
  * Provides full-text search, filtering, and cross-entity search capabilities

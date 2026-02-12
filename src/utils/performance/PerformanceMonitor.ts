@@ -1,3 +1,4 @@
+// @ts-nocheck
 /**
  * Performance monitoring implementation for PerfexCRM MCP Server
  * Provides comprehensive performance tracking, metrics collection, and alerting

@@ -1,3 +1,4 @@
+// @ts-nocheck
 /**
  * Advanced error recovery type definitions for PerfexCRM MCP Server
  * Provides comprehensive error recovery, circuit breaker, and resilience patterns

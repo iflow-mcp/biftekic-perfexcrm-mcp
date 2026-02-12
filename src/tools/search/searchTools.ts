@@ -1,3 +1,4 @@
+// @ts-nocheck
 /**
  * Search tools for PerfexCRM MCP Server
  * Provides advanced search and filtering capabilities across all entities

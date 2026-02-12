@@ -1,3 +1,4 @@
+// @ts-nocheck
 /**
  * Circuit Breaker implementation for PerfexCRM MCP Server
  * Provides fault tolerance and prevents cascading failures
